@@ -113,6 +113,10 @@
       "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
       "src": "https://github.com/folke/tokyonight.nvim"
     },
+    "vim-herdr-navigation": {
+      "rev": "7873100eb47212269005c693effb2a844986b30f",
+      "src": "https://github.com/paulbkim-dev/vim-herdr-navigation"
+    },
     "vim-tmux-navigator": {
       "rev": "e41c431a0c7b7388ae7ba341f01a0d217eb3a432",
       "src": "https://github.com/christoomey/vim-tmux-navigator"
